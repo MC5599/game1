@@ -1,0 +1,626 @@
+[
+	{"location": "Room1"},
+	{"random": "30"},
+	{"go_to": "Q1"},
+	{"go_to": "Q2"},
+	
+	{"anchor": "Q1"},
+	{"speaker": "Detective1", "emotion": "Angry","text": "I know you committed the crime!", "expression": "Slam"},
+	{"speaker": "Detective1", "text": "If you did not, this next question should be easy for you.", "expression": "Slam"},
+	{"speaker": "Detective1", "emotion": "Questioning", "text": "Where were you when Mr Hailem was murdered?"},
+	{"choices":
+		[
+			{"text": "Home.", "go_to": "Q1_1"},
+			{"text": "His house.", "go_to": "Q1_2"}
+		]
+	},
+	
+	{"anchor": "Q1_1"},
+	{"speaker": "Detective1", "emotion": "Angry", "text": "Liar!", "expression": "Slam"},
+	{"speaker": "Detective1", "text": "Your neighbour Claire, and the janitor, didn't see you return to your apartment before 4pm.", "expression": "Slam"},
+	{"speaker": "Detective1", "emotion": "Questioning", "text": "Claire also saw you leave your apartment at 11am. Awfully suspicious, ain't it?", "expression": "Slam"},
+	{"go_to": "YouHome"},
+	
+	{"anchor": "Q1_2"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "So you admit it. Interesting..."},
+	{"go_to": "VictimHome"},
+	
+	{"anchor": "YouHome"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Moving on..."},
+	{"go_to": "YouHomeQ2"},
+	
+	{"anchor": "VictimHome"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Moving on..."},
+	{"go_to": "VictimHomeQ2"},
+	
+	{"anchor": "YouHomeQ2"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Second question."},
+	{"speaker": "Detective1", "emotion": "Questioning", "text": "What were you doing yesterday, at 3pm?"},
+	{"choices":
+		[
+			{"text": "Sleeping.", "go_to": "Q1_1_Q2_1"},
+			{"text": "Strolling.", "go_to": "Q1_1_Q2_2"},
+			{"text": "Killing Hailem.", "go_to": "Q1_1_Q2_3"}
+		]
+	},
+	
+	{"anchor": "Q1_1_Q2_1"},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "You were sleeping... Interesting answer, truly.", "expression": "Slam"},
+	{"go_to": "YouHomeSleep"},
+	
+	{"anchor": "Q1_1_Q2_2"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "...I suppose that is plausible. You were reportedly seen on the streets around then, afterall."},
+	{"go_to": "YouHomeStroll"},
+	
+	{"anchor": "Q1_1_Q2_3"},
+	{"speaker": "Detective1", "emotion": "Angry", "text": "You..!", "expression": "Slam"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "...Wait. You are messing with me. Aren't you."},
+	{"speaker": "Detective1", "text": "Regardless, it is noted."},
+	{"go_to": "YouHomeKill"},
+	
+	{"anchor": "YouHomeSleep"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Anyway..."},
+	{"go_to": "YouHomeSleepQ3"},
+	
+	{"anchor": "YouHomeStroll"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Anyway..."},
+	{"go_to": "YouHomeStrollQ3"},
+	
+	{"anchor": "YouHomeKill"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Anyway..."},
+	{"go_to": "YouHomeKillQ3"},
+	
+	{"anchor": "YouHomeSleepQ3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "Second Question..."},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Was anyone with you when the crime occured?"},
+	{"choices":
+		[
+			{"text": "I was alone.", "go_to": "Q1_1_Q2_1_Q3_1"},
+			{"text": "The janitor.", "go_to": "Q1_1_Q2_1_Q3_2"},
+			{"text": "Mr Hailem.", "go_to": "Q1_1_Q2_1_Q3_3"}
+		]
+	},
+	
+	{"anchor": "Q1_1_Q2_1_Q3_1"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...That could be true. Noted."},
+	{"go_to": "YouHomeSleepNoOne"},
+	
+	{"anchor": "YouHomeSleepNoOne"},
+	{"next_scene": "trial", "transition": "slide"},
+	
+	
+	{"anchor": "Q1_1_Q2_1_Q3_2"},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Really? I find that hard to believe, as no one has seen you during that time."},
+	{"go_to": "YouHomeSleepJanitor"},
+	
+	{"anchor": "YouHomeSleepJanitor"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "Q1_1_Q2_1_Q3_3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...Quite intriguing."},
+	{"go_to": "YouHomeSleepVictim"},
+	
+	{"anchor": "YouHomeSleepVictim"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "YouHomeStrollQ3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "Second Question..."},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Was anyone with you when the crime occured?"},
+	{"choices":
+		[
+			{"text": "I was alone.", "go_to": "Q1_1_Q2_2_Q3_1"},
+			{"text": "The janitor.", "go_to": "Q1_1_Q2_2_Q3_2"},
+			{"text": "Mr Hailem.", "go_to": "Q1_1_Q2_2_Q3_3"}
+		]
+	},
+	
+	{"anchor": "Q1_1_Q2_2_Q3_1"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...That could be true. Noted."},
+	{"go_to": "YouHomeStrollNoOne"},
+	
+	{"anchor": "YouHomeStrollNoOne"},
+	{"next_scene": "trial", "transition": "slide"},
+	
+	
+	{"anchor": "Q1_1_Q2_2_Q3_2"},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Really? I find that hard to believe, as no one has seen you during that time."},
+	{"go_to": "YouHomeStrollJanitor"},
+	
+	{"anchor": "YouHomeStrollJanitor"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "Q1_1_Q2_2_Q3_3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...Quite intriguing."},
+	{"go_to": "YouHomeStrollVictim"},
+	
+	{"anchor": "YouHomeStrollVictim"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "YouHomeKillQ3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "Second Question..."},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Was anyone with you when the crime occured?"},
+	{"choices":
+		[
+			{"text": "I was alone.", "go_to": "Q1_1_Q2_3_Q3_1"},
+			{"text": "The janitor.", "go_to": "Q1_1_Q2_3_Q3_2"},
+			{"text": "Mr Hailem.", "go_to": "Q1_1_Q2_3_Q3_3"}
+		]
+	},
+	
+	{"anchor": "Q1_1_Q2_3_Q3_1"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...That could be true. Noted."},
+	{"go_to": "YouHomeKillNoOne"},
+	
+	{"anchor": "YouHomeKillNoOne"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	
+	{"anchor": "Q1_1_Q2_3_Q3_2"},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Really? I find that hard to believe, as no one has seen you during that time."},
+	{"go_to": "YouHomeKillJanitor"},
+	
+	{"anchor": "YouHomeKillJanitor"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "Q1_1_Q2_3_Q3_3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...Quite intriguing."},
+	{"go_to": "YouHomeKillVictim"},
+	
+	{"anchor": "YouHomeKillVictim"},
+	{"next_scene": "confessed", "transition": "slide"},
+	
+	{"anchor": "VictimHomeQ2"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Second question."},
+	{"speaker": "Detective1", "emotion": "Questioning", "text": "What were you doing yesterday, at 3pm?"},
+	{"choices":
+		[
+			{"text": "Sleeping.", "go_to": "Q1_2_Q2_1"},
+			{"text": "Strolling.", "go_to": "Q1_2_Q2_2"},
+			{"text": "Killing Hailem.", "go_to": "Q1_2_Q2_3"}
+		]
+	},
+	
+	{"anchor": "Q1_2_Q2_1"},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "You were sleeping... Interesting answer, truly.", "expression": "Slam"},
+	{"go_to": "VictimHomeSleep"},
+	
+	{"anchor": "Q1_2_Q2_2"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "...I suppose that is plausible. You were reportedly seen on the streets around then, afterall."},
+	{"go_to": "VictimHomeStroll"},
+	
+	{"anchor": "Q1_2_Q2_3"},
+	{"speaker": "Detective1", "emotion": "Angry", "text": "You..!", "expression": "Slam"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "...Wait. You are messing with me. Aren't you."},
+	{"speaker": "Detective1", "text": "Regardless, it is noted."},
+	{"go_to": "VictimHomeKill"},
+	
+	{"anchor": "VictimHomeSleep"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Anyway..."},
+	{"go_to": "VictimHomeSleepQ3"},
+	
+	{"anchor": "VictimHomeStroll"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Anyway..."},
+	{"go_to": "VictimHomeStrollQ3"},
+	
+	{"anchor": "VictimHomeKill"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Anyway..."},
+	{"go_to": "VictimHomeKillQ3"},
+	
+	{"anchor": "VictimHomeSleepQ3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "Final Question..."},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Was anyone with you when the crime occured?"},
+	{"choices":
+		[
+			{"text": "I was alone.", "go_to": "Q1_2_Q2_1_Q3_1"},
+			{"text": "The janitor.", "go_to": "Q1_2_Q2_1_Q3_2"},
+			{"text": "Mr Hailem.", "go_to": "Q1_2_Q2_1_Q3_3"}
+		]
+	},
+	
+	{"anchor": "Q1_2_Q2_1_Q3_1"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...That could be true. Noted."},
+	{"go_to": "VictimHomeSleepNoOne"},
+	
+	{"anchor": "VictimHomeSleepNoOne"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	
+	{"anchor": "Q1_2_Q2_1_Q3_2"},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Really? I find that hard to believe, as no one has seen you during that time."},
+	{"go_to": "VictimHomeSleepJanitor"},
+	
+	{"anchor": "VictimHomeSleepJanitor"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "Q1_1_Q2_1_Q3_3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...Quite intriguing."},
+	{"go_to": "VictimHomeSleepVictim"},
+	
+	{"anchor": "VictimHomeSleepVictim"},
+	{"next_scene": "lover", "transition": "slide"},
+	
+	{"anchor": "VictimHomeStrollQ3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "Final Question..."},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Was anyone with you when the crime occured?"},
+	{"choices":
+		[
+			{"text": "I was alone.", "go_to": "Q1_2_Q2_2_Q3_1"},
+			{"text": "The janitor.", "go_to": "Q1_2_Q2_2_Q3_2"},
+			{"text": "Mr Hailem.", "go_to": "Q1_2_Q2_2_Q3_3"}
+		]
+	},
+	
+	{"anchor": "Q1_2_Q2_2_Q3_1"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...That could be true. Noted."},
+	{"go_to": "VictimHomeStrollNoOne"},
+	
+	{"anchor": "VictimHomeStrollNoOne"},
+	{"next_scene": "pass", "transition": "slide"},
+	
+	
+	{"anchor": "Q1_2_Q2_2_Q3_2"},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Really? I find that hard to believe, as no one has seen you during that time."},
+	{"go_to": "VictimHomeStrollJanitor"},
+	
+	{"anchor": "VictimHomeStrollJanitor"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "Q1_2_Q2_2_Q3_3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...Quite intriguing."},
+	{"go_to": "YouHomeStrollVictim"},
+	
+	{"anchor": "VictimHomeStrollVictim"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "VictimHomeKillQ3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "Final Question..."},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Was anyone with you when the crime occured?"},
+	{"choices":
+		[
+			{"text": "I was alone.", "go_to": "Q1_2_Q2_3_Q3_1"},
+			{"text": "The janitor.", "go_to": "Q1_2_Q2_3_Q3_2"},
+			{"text": "Mr Hailem.", "go_to": "Q1_2_Q2_3_Q3_3"}
+		]
+	},
+	
+	{"anchor": "Q1_2_Q2_3_Q3_1"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...That could be true. Noted."},
+	{"go_to": "VictimHomeKillNoOne"},
+	
+	{"anchor": "VictimHomeKillNoOne"},
+	{"next_scene": "confessed", "transition": "slide"},
+	
+	
+	{"anchor": "Q1_2_Q2_3_Q3_2"},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Really? I find that hard to believe, as no one has seen you during that time."},
+	{"go_to": "VictimHomeKillJanitor"},
+	
+	{"anchor": "VictimHomeKillJanitor"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "Q1_1_Q2_3_Q3_3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...Quite intriguing."},
+	{"go_to": "VictimHomeKillVictim"},
+	
+	{"anchor": "VictimHomeKillVictim"},
+	{"next_scene": "confessed", "transition": "slide"},
+	
+	{"anchor": "Q2"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Let's start with something easy."},
+	{"speaker": "Detective1", "emotion": "Questioning", "text": "What were you doing yesterday, at 3pm?"},
+	{"choices":
+		[
+			{"text": "Sleeping.", "go_to": "Q2_1"},
+			{"text": "Strolling.", "go_to": "Q2_2"},
+			{"text": "Killing Hailem.", "go_to": "Q2_3"}
+		]
+	},
+	
+	{"anchor": "Q2_1"},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "You were sleeping... Interesting answer, truly.", "expression": "Slam"},
+	{"go_to": "Sleep"},
+	
+	{"anchor": "Q2_2"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "...I suppose that is plausible. You were reportedly seen on the streets around then, afterall."},
+	{"go_to": "Stroll"},
+	
+	{"anchor": "Q2_3"},
+	{"speaker": "Detective1", "emotion": "Angry", "text": "You..!", "expression": "Slam"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "...Wait. You are messing with me. Aren't you."},
+	{"speaker": "Detective1", "text": "Regardless, it is noted."},
+	{"go_to": "Kill"},
+	
+	{"anchor": "Sleep"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Anyway..."},
+	{"go_to": "SleepQ1"},
+	
+	{"anchor": "Stroll"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Anyway..."},
+	{"go_to": "StrollQ1"},
+	
+	{"anchor": "Kill"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Anyway..."},
+	{"go_to": "KillQ1"},
+	
+	{"anchor": "SleepQ1"},
+	{"speaker": "Detective1", "emotion": "Angry","text": "I know you committed the crime!", "expression": "Slam"},
+	{"speaker": "Detective1", "text": "If you did not, this next question should be easy for you.", "expression": "Slam"},
+	{"speaker": "Detective1", "emotion": "Questioning", "text": "Where were you when Mr Hailem was murdered?"},
+	{"choices":
+		[
+			{"text": "Home.", "go_to": "Q2_1_Q1_1"},
+			{"text": "His house.", "go_to": "Q2_1_Q1_2"}
+		]
+	},
+	
+	{"anchor": "Q2_1_Q1_1"},
+	{"speaker": "Detective1", "emotion": "Angry", "text": "Liar!", "expression": "Slam"},
+	{"speaker": "Detective1", "text": "Your neighbour Claire, and the janitor, didn't see you return to your apartment before 4pm.", "expression": "Slam"},
+	{"speaker": "Detective1", "emotion": "Questioning", "text": "Claire also saw you leave your apartment at 11am. Awfully suspicious, ain't it?", "expression": "Slam"},
+	{"go_to": "SleepYouHome"},
+	
+	{"anchor": "Q2_1_Q1_2"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "So you admit it. Interesting..."},
+	{"go_to": "SleepVictimHome"},
+	
+	{"anchor": "SleepYouHome"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Moving on..."},
+	{"go_to": "SleepYouHomeQ3"},
+	
+	{"anchor": "SleepVictimHome"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Moving on..."},
+	{"go_to": "SleepVictimHomeQ3"},
+	
+	{"anchor": "SleepYouHomeQ3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "Final Question..."},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Was anyone with you when the crime occured?"},
+	{"choices":
+		[
+			{"text": "I was alone.", "go_to": "Q2_1_Q1_1_Q3_1"},
+			{"text": "The janitor.", "go_to": "Q2_1_Q1_1_Q3_2"},
+			{"text": "Mr Hailem.", "go_to": "Q2_1_Q1_1_Q3_3"}
+		]
+	},
+	
+	{"anchor": "Q2_1_Q1_1_Q3_1"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...That could be true. Noted."},
+	{"go_to": "SleepYouHomeNoOne"},
+	
+	{"anchor": "SleepYouHomeNoOne"},
+	{"next_scene": "pass", "transition": "slide"},
+	
+	{"anchor": "Q2_1_Q2_1_Q3_2"},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Really? I find that hard to believe, as no one has seen you during that time."},
+	{"go_to": "SleepYouHomeJanitor"},
+	
+	{"anchor": "SleepYouHomeJanitor"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "Q2_1_Q1_1_Q3_3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...Quite intriguing."},
+	{"go_to": "SleepYouHomeVictim"},
+	
+	{"anchor": "SleepYouHomeVictim"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "SleepVictimHomeQ3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "Final Question..."},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Was anyone with you when the crime occured?"},
+	{"choices":
+		[
+			{"text": "I was alone.", "go_to": "Q2_1_Q1_2_Q3_1"},
+			{"text": "The janitor.", "go_to": "Q2_1_Q1_2_Q3_2"},
+			{"text": "Mr Hailem.", "go_to": "Q2_1_Q1_2_Q3_3"}
+		]
+	},
+	
+	{"anchor": "Q2_1_Q1_2_Q3_1"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...That could be true. Noted."},
+	{"go_to": "SleepVictimHomeNoOne"},
+	
+	{"anchor": "SleepVictimHomeNoOne"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	
+	{"anchor": "Q2_1_Q1_2_Q3_2"},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Really? I find that hard to believe, as no one has seen you during that time."},
+	{"go_to": "SleepVictimHomeJanitor"},
+	
+	{"anchor": "SleepVictimHomeJanitor"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "Q2_1_Q1_2_Q3_3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...Quite intriguing."},
+	{"go_to": "SleepVictimHomeVictim"},
+	
+	{"anchor": "SleepVictimHomeVictim"},
+	{"next_scene": "lover", "transition": "slide"},
+	
+	{"anchor": "StrollQ1"},
+	{"speaker": "Detective1", "emotion": "Angry","text": "I know you committed the crime!", "expression": "Slam"},
+	{"speaker": "Detective1", "text": "If you did not, this next question should be easy for you.", "expression": "Slam"},
+	{"speaker": "Detective1", "emotion": "Questioning", "text": "Where were you when Mr Hailem was murdered?"},
+	{"choices":
+		[
+			{"text": "Home.", "go_to": "Q2_2_Q1_1"},
+			{"text": "His house.", "go_to": "Q2_2_Q1_2"}
+		]
+	},
+	
+	{"anchor": "Q2_2_Q1_1"},
+	{"speaker": "Detective1", "emotion": "Angry", "text": "Liar!", "expression": "Slam"},
+	{"speaker": "Detective1", "text": "Your neighbour Claire, and the janitor, didn't see you return to your apartment before 4pm.", "expression": "Slam"},
+	{"speaker": "Detective1", "emotion": "Questioning", "text": "Claire also saw you leave your apartment at 11am. Awfully suspicious, ain't it?", "expression": "Slam"},
+	{"go_to": "StrollYouHome"},
+	
+	{"anchor": "Q2_2_Q1_2"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "So you admit it. Interesting..."},
+	{"go_to": "StrollVictimHome"},
+	
+	{"anchor": "StrollYouHome"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Moving on..."},
+	{"go_to": "StrollYouHomeQ3"},
+	
+	{"anchor": "StrollVictimHome"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Moving on..."},
+	{"go_to": "StrollVictimHomeQ3"},
+	
+	{"anchor": "StrollYouHomeQ3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "Final Question..."},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Was anyone with you when the crime occured?"},
+	{"choices":
+		[
+			{"text": "I was alone.", "go_to": "Q2_2_Q1_1_Q3_1"},
+			{"text": "The janitor.", "go_to": "Q2_2_Q1_1_Q3_2"},
+			{"text": "Mr Hailem.", "go_to": "Q2_2_Q1_1_Q3_3"}
+		]
+	},
+	
+	{"anchor": "Q2_2_Q1_1_Q3_1"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...That could be true. Noted."},
+	{"go_to": "StrollYouHomeNoOne"},
+	
+	{"anchor": "StrollYouHomeNoOne"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "Q2_2_Q2_1_Q3_2"},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Really? I find that hard to believe, as no one has seen you during that time."},
+	{"go_to": "StrollYouHomeJanitor"},
+	
+	{"anchor": "StrollYouHomeJanitor"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "Q2_2_Q1_1_Q3_3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...Quite intriguing."},
+	{"go_to": "StrollYouHomeVictim"},
+	
+	{"anchor": "SleepYouHomeVictim"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "StrollVictimHomeQ3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "Final Question..."},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Was anyone with you when the crime occured?"},
+	{"choices":
+		[
+			{"text": "I was alone.", "go_to": "Q2_2_Q1_2_Q3_1"},
+			{"text": "The janitor.", "go_to": "Q2_2_Q1_2_Q3_2"},
+			{"text": "Mr Hailem.", "go_to": "Q2_2_Q1_2_Q3_3"}
+		]
+	},
+	
+	{"anchor": "Q2_2_Q1_2_Q3_1"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...That could be true. Noted."},
+	{"go_to": "StrollVictimHomeNoOne"},
+	
+	{"anchor": "StrollVictimHomeNoOne"},
+	{"next_scene": "pass", "transition": "slide"},
+	
+	
+	{"anchor": "Q2_2_Q1_2_Q3_2"},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Really? I find that hard to believe, as no one has seen you during that time."},
+	{"go_to": "StrollVictimHomeJanitor"},
+	
+	{"anchor": "StrollVictimHomeJanitor"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "Q2_2_Q1_2_Q3_3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...Quite intriguing."},
+	{"go_to": "StrollVictimHomeVictim"},
+	
+	{"anchor": "StrollVictimHomeVictim"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "KillQ1"},
+	{"speaker": "Detective1", "emotion": "Angry","text": "I know you committed the crime!", "expression": "Slam"},
+	{"speaker": "Detective1", "text": "If you did not, this next question should be easy for you.", "expression": "Slam"},
+	{"speaker": "Detective1", "emotion": "Questioning", "text": "Where were you when Mr Hailem was murdered?"},
+	{"choices":
+		[
+			{"text": "Home.", "go_to": "Q2_3_Q1_1"},
+			{"text": "His house.", "go_to": "Q2_3_Q1_2"}
+		]
+	},
+	
+	{"anchor": "Q2_3_Q1_1"},
+	{"speaker": "Detective1", "emotion": "Angry", "text": "Liar!", "expression": "Slam"},
+	{"speaker": "Detective1", "text": "Your neighbour Claire, and the janitor, didn't see you return to your apartment before 4pm.", "expression": "Slam"},
+	{"speaker": "Detective1", "emotion": "Questioning", "text": "Claire also saw you leave your apartment at 11am. Awfully suspicious, ain't it?", "expression": "Slam"},
+	{"go_to": "KillYouHome"},
+	
+	{"anchor": "Q2_3_Q1_2"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "So you admit it. Interesting..."},
+	{"go_to": "KillVictimHome"},
+	
+	{"anchor": "KillYouHome"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Moving on..."},
+	{"go_to": "KillYouHomeQ3"},
+	
+	{"anchor": "KillVictimHome"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Moving on..."},
+	{"go_to": "KillVictimHomeQ3"},
+	
+	{"anchor": "KillYouHomeQ3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "Final Question..."},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Was anyone with you when the crime occured?"},
+	{"choices":
+		[
+			{"text": "I was alone.", "go_to": "Q2_3_Q1_1_Q3_1"},
+			{"text": "The janitor.", "go_to": "Q2_3_Q1_1_Q3_2"},
+			{"text": "Mr Hailem.", "go_to": "Q2_3_Q1_1_Q3_3"}
+		]
+	},
+	
+	{"anchor": "Q2_3_Q1_1_Q3_1"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...That could be true. Noted."},
+	{"go_to": "KillYouHomeNoOne"},
+	
+	{"anchor": "KillYouHomeNoOne"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "Q2_3_Q2_1_Q3_2"},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Really? I find that hard to believe, as no one has seen you during that time."},
+	{"go_to": "KillYouHomeJanitor"},
+	
+	{"anchor": "KillYouHomeJanitor"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "Q2_3_Q1_1_Q3_3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...Quite intriguing."},
+	{"go_to": "KillYouHomeVictim"},
+	
+	{"anchor": "KillYouHomeVictim"},
+	{"next_scene": "confess", "transition": "slide"},
+	
+	{"anchor": "StrollVictimHomeQ3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "Final Question..."},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Was anyone with you when the crime occured?"},
+	{"choices":
+		[
+			{"text": "I was alone.", "go_to": "Q2_3_Q1_2_Q3_1"},
+			{"text": "The janitor.", "go_to": "Q2_3_Q1_2_Q3_2"},
+			{"text": "Mr Hailem.", "go_to": "Q2_3_Q1_2_Q3_3"}
+		]
+	},
+	
+	{"anchor": "Q2_3_Q1_2_Q3_1"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...That could be true. Noted."},
+	{"go_to": "KillVictimHomeNoOne"},
+	
+	{"anchor": "KillVictimHomeNoOne"},
+	{"next_scene": "confess", "transition": "slide"},
+	
+	
+	{"anchor": "Q2_3_Q1_2_Q3_2"},
+	{"speaker": "Detective1", "emotion": "Questioning","text": "Really? I find that hard to believe, as no one has seen you during that time."},
+	{"go_to": "KillVictimHomeJanitor"},
+	
+	{"anchor": "KillVictimHomeJanitor"},
+	{"next_scene": "liar", "transition": "slide"},
+	
+	{"anchor": "Q2_3_Q1_2_Q3_3"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "...Quite intriguing."},
+	{"go_to": "KillVictimHomeVictim"},
+	
+	{"anchor": "KillVictimHomeVictim"},
+	{"next_scene": "confess", "transition": "slide"},
+]

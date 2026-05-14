@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://6r20fwfmbg06"]
+
+[ext_resource type="Theme" uid="uid://e2cwo4ouqtwx" path="res://resources/new_theme.tres" id="1_85eds"]
+
+[node name="Button" type="Button"]
+custom_minimum_size = Vector2(240, 24)
+offset_right = 240.0
+offset_bottom = 24.0
+theme = ExtResource("1_85eds")
+text = "Choice."

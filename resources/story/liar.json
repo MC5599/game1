@@ -1,0 +1,11 @@
+[
+	{"location": "BG2"},
+	{"speaker": "Detective1", "emotion": "Angry","text": "The results are in, and you are in trouble."},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "Your answers were obviously incorrect. So we find you guilty."},
+	{"speaker": "Detective1", "emotion": "Angry", "text": "Hope you're happy with yourself.", "expression": "Slam"},
+	{"speaker": "Detective1", "text": "Goodbye."},
+	{"speaker": "You", "text": "(You lost...)"},
+	{"go_to": "end"},
+	{"anchor": "end"},
+	{"next_scene": "", "transition": "fade"}
+]

@@ -1,0 +1,11 @@
+[
+	{"location": "BG2"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "The results are in."},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "Due to the lack of conclusive evidence, you are put on trial."},
+	{"speaker": "Detective1","text": "This is the end, for now."},
+	{"speaker": "Detective1","text": "Goodbye."},
+	{"speaker": "You", "text": "(You lost...)"},
+	{"go_to": "end"},
+	{"anchor": "end"},
+	{"next_scene": "", "transition": "fade"}
+]

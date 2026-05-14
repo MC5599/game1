@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://bmbydeptf5uoy"]
+
+[ext_resource type="Script" path="res://scripts/character_sprite.gd" id="1_32b7a"]
+[ext_resource type="SpriteFrames" uid="uid://cviv715joa6ml" path="res://resources/detective1_sprites.tres" id="1_ijah4"]
+
+[node name="CharacterSprite" type="Node2D"]
+script = ExtResource("1_32b7a")
+
+[node name="AnimatedSprite" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("1_ijah4")
+animation = &"Idle"

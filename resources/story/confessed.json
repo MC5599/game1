@@ -1,0 +1,10 @@
+[
+	{"location": "BG2"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "The results are in, and apparently you confessed your own crimes."},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "Good on you for doing the right thing now. Time to lock you up."},
+	{"speaker": "Detective1","text": "Goodbye."},
+	{"speaker": "You", "text": "(You lost...)"},
+	{"go_to": "end"},
+	{"anchor": "end"},
+	{"next_scene": "", "transition": "fade"}
+]

@@ -1,0 +1,10 @@
+[
+	{"location": "BG2"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "The results are in."},
+	{"speaker": "Detective1", "text": "Here's the answers you gave."},
+	{"speaker": "Detective1", "text": "Second Question..."},
+	{"speaker": "Detective1","text": "The End."},
+	{"go_to": "end"},
+	{"anchor": "end"},
+	{"next_scene": "", "transition": "fade"}
+]

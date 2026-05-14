@@ -1,0 +1,10 @@
+[
+	{"location": "BG2"},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "The results are in, and it seems like you... had close relations to Mr Hailem."},
+	{"speaker": "Detective1", "emotion": "Thinking","text": "Condolences for your loss, and we will let you leave now."},
+	{"speaker": "Detective1","text": "Goodbye."},
+	{"speaker": "You", "text": "(You won!)"},
+	{"go_to": "end"},
+	{"anchor": "end"},
+	{"next_scene": "", "transition": "fade"}
+]

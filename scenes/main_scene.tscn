@@ -1,0 +1,48 @@
+[gd_scene load_steps=6 format=3 uid="uid://dj2thayjorh3j"]
+
+[ext_resource type="Script" path="res://scripts/main_scene.gd" id="1_3evyl"]
+[ext_resource type="Texture2D" uid="uid://ccug11glejd4h" path="res://sprites/images/BG2.png" id="2_8k1bq"]
+[ext_resource type="PackedScene" uid="uid://bmbydeptf5uoy" path="res://scenes/character_sprite.tscn" id="3_e3634"]
+[ext_resource type="PackedScene" uid="uid://cny2yy3nw58rn" path="res://scenes/dialogue_ui.tscn" id="4_lyeht"]
+[ext_resource type="Texture2D" uid="uid://bummbcgjh35nm" path="res://sprites/images/Table.png" id="5_n0fvf"]
+
+[node name="MainScene" type="Node2D"]
+script = ExtResource("1_3evyl")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = -1
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_8k1bq")
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="."]
+
+[node name="Control" type="Control" parent="CanvasLayer2"]
+layout_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="CharacterSprite" parent="CanvasLayer2/Control" instance=ExtResource("3_e3634")]
+position = Vector2(0, -100)
+scale = Vector2(4, 4)
+
+[node name="DialogueUI" parent="CanvasLayer2" instance=ExtResource("4_lyeht")]
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer2"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("5_n0fvf")

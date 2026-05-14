@@ -1,0 +1,32 @@
+[
+	{"location": "BG2"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Dr Spades. Greetings."},
+	{"speaker": "You", "text": "..."},
+	{"speaker": "You", "text": "(Yesterday, at 3pm, you have killed Hailem Clubs, Your Employer.)"},
+	{"speaker": "You", "text": "(He had caused the death of many patients under your care, poisioning their food.)"},
+	{"speaker": "You", "text": "(One day, you found the keys to Mr Hailem's backyard. You decided to enact revenge.)"},
+	{"speaker": "You", "text": "(You have drugged his food during lunch, and while he laid unconscious his own home, you killed him with a club to the head.)"},
+	{"speaker": "You", "text": "(It was quite ironic, but regardless...)"},
+	{"speaker": "You", "text": "(You cannot afford to get arrested.)"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Alright, my dear suspect. Answer a few questions, and you may leave."},
+	{"speaker": "Detective1", "text": "However, if you are guilty of the crime, we have no choice but to imprison you."},
+	{"speaker": "Detective1", "emotion": "Questioning", "text": "Do you understand?"},
+	{"choices":
+		[
+			{"text": "Yes.", "go_to": "Yes_"},
+			{"text": "No.", "go_to": "No_"}
+		]
+	},
+	
+	{"anchor": "Yes_"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Good to know."},
+	{"go_to": "end"},
+	
+	{"anchor": "No_"},
+	{"speaker": "Detective1", "emotion": "Angry", "text": "Well too bad!"},
+	{"go_to": "end"},
+	
+	{"anchor": "end"},
+	{"speaker": "Detective1", "emotion": "Thinking", "text": "Let us begin..."},
+	{"next_scene": "first_scene", "transition": "fade"}
+]

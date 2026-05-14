@@ -1,0 +1,39 @@
+[gd_resource type="SpriteFrames" load_steps=5 format=3 uid="uid://cviv715joa6ml"]
+
+[ext_resource type="Texture2D" uid="uid://dclhraq2dugl8" path="res://sprites/Detective1/Idle/Idle.png" id="1_uskpx"]
+[ext_resource type="Texture2D" uid="uid://djx0d16ptf813" path="res://sprites/Detective1/Slam-Idle/Slam-Idle.png" id="2_0bki8"]
+[ext_resource type="Texture2D" uid="uid://c0e3jmk4kl37y" path="res://sprites/Detective1/Slam/Slam1.png" id="3_t0mxn"]
+[ext_resource type="Texture2D" uid="uid://dlyhaqtwwa1yg" path="res://sprites/Detective1/Slam/Slam2.png" id="4_8u3cm"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_uskpx")
+}],
+"loop": false,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_t0mxn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_8u3cm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_t0mxn")
+}],
+"loop": false,
+"name": &"Slam",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_0bki8")
+}],
+"loop": false,
+"name": &"Slam-Idle",
+"speed": 5.0
+}]
